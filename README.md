@@ -1,6 +1,10 @@
 # Scope Cutter
 Simple project developed to help CS students develop projects without over-engineering. The essential MVP project.
 
+## What is Scope cutter
+Scope cutter is a tool for developers that usually tend to overengineer simple projects and can't finish any of them. ScopeCutter limits you create one project at a time and forces you to wor in the only 3 main features, so you can ship it fast and progress in your coding journey.
+Written in only raw html, css and javascript. No fancy frameworks.
+
 ## Technologies
 The initial version of the project includes only:
 - HTML
